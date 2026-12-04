@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101b">
+  <title>SAIA TOP UP MANAKARA | Recharge Free Fire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">⚡ Recharge Free Fire • Service rapide • SAIA TOP UP MANAKARA</div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="SAIA TOP UP MANAKARA">
+      <span class="brand-mark">S</span>
+      <span>SAIA <b>TOP UP</b><small>MANAKARA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="mainNav">
+      <a href="#accueil">Accueil</a><a href="#offres">Nos offres</a><a href="#commande">Commander</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#commande">Acheter maintenant <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> BOUTIQUE DE RECHARGE FREE FIRE</div>
+        <h1>BOOSTEZ VOTRE<br><span>EXPÉRIENCE</span></h1>
+        <p>Vos diamants Free Fire en quelques étapes. Choisissez votre pack, vérifiez votre joueur et envoyez votre preuve de paiement.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#offres">Découvrir les offres <span>→</span></a><a class="btn btn-outline" href="#commande">Commander</a></div>
+        <div class="hero-trust"><span>✓ Prix affichés en Ariary</span><span>✓ Assistance WhatsApp</span><span>✓ Vérification avant recharge</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration de diamants">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="diamond-glow"></div>
+        <div class="diamond">◆</div>
+        <div class="floating-chip chip-top">FREE FIRE</div><div class="floating-chip chip-bottom">DIAMONDS <b>💎</b></div>
+        <div class="hero-stat"><b>SAIA TOP UP</b><small>Votre recharge, notre priorité</small></div>
+      </div>
+    </section>
+
+    <section class="quick-benefits">
+      <div><span class="benefit-icon">⚡</span><p><b>Commande simple</b><small>Quelques étapes seulement</small></p></div>
+      <div><span class="benefit-icon">🔎</span><p><b>Vérification UID</b><small>Nom joueur à confirmer</small></p></div>
+      <div><span class="benefit-icon">🛡️</span><p><b>Paiement contrôlé</b><small>Preuve vérifiée par le vendeur</small></p></div>
+    </section>
+
+    <section class="section" id="offres">
+      <div class="section-heading"><div><div class="eyebrow">NOS PRODUITS</div><h2>Choisissez votre <span>offre</span></h2></div><p>Des packs pour tous les joueurs.</p></div>
+      <div class="category-tabs" role="tablist">
+        <button class="tab active" data-category="uid">💎 Diamants UID</button>
+        <button class="tab" data-category="largage">🎁 Largage</button>
+        <button class="tab" data-category="abonnement">👑 Abonnements</button>
+        <button class="tab" data-category="levelup">🚀 Level Up</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="order-section section" id="commande">
+      <div class="section-heading"><div><div class="eyebrow">FINALISER VOTRE ACHAT</div><h2>Votre <span>commande</span></h2></div><p>Remplissez les informations ci-dessous.</p></div>
+      <div class="order-layout">
+        <form class="order-form" id="orderForm">
+          <div class="form-step"><span>01</span><div><h3>Informations du joueur</h3><p>Indiquez l'UID ou les informations demandées.</p></div></div>
+          <label for="buyerName">Votre nom</label><input id="buyerName" name="buyerName" placeholder="Nom et prénom" required>
+          <label for="categorySelect">Catégorie</label>
+          <select id="categorySelect" name="category">
+            <option value="uid">Diamants par UID</option><option value="largage">Largage par compte</option><option value="abonnement">Abonnement par compte</option><option value="levelup">Level Up</option>
+          </select>
+          <label for="playerInfo" id="playerInfoLabel">UID Free Fire</label>
+          <div class="uid-row"><input id="playerInfo" name="playerInfo" placeholder="Entrez votre UID Free Fire" required><button type="button" class="btn btn-dark" id="lookupBtn">Rechercher</button></div>
+          <div class="lookup-result" id="lookupResult">La recherche automatique du nom nécessite une API officielle connectée.</div>
+          <label for="offerSelect">Offre choisie</label><select id="offerSelect" name="offer"></select>
+          <div class="price-line"><span>Montant de l'offre</span><b id="priceDisplay">—</b></div>
+          <div class="form-step payment-step"><span>02</span><div><h3>Paiement & justificatif</h3><p>Choisissez votre moyen de paiement.</p></div></div>
+          <label for="paymentMethod">Moyen de paiement</label>
+          <select id="paymentMethod" name="paymentMethod"><option value="">Sélectionnez un moyen de paiement</option><option>MVola</option><option>Orange Money</option><option>Airtel Money</option><option>Autre / à confirmer sur WhatsApp</option></select>
+          <div class="fee-note">Les frais éventuels de transfert ou de retrait doivent être confirmés avec le vendeur avant le paiement.</div>
+          <label for="transactionRef">Référence de transaction</label><input id="transactionRef" name="transactionRef" placeholder="Numéro ou référence de paiement">
+          <label for="proofFile">Capture d'écran / preuve de paiement</label><input id="proofFile" name="proofFile" type="file" accept="image/*">
+          <p class="privacy-note">Ne transmettez jamais votre code secret, mot de passe ou code OTP. La preuve sera vérifiée manuellement par le vendeur.</p>
+          <button class="btn btn-primary submit-btn" type="submit">Envoyer ma commande <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+        <aside class="order-summary">
+          <div class="summary-top"><span>RÉCAPITULATIF</span><span class="summary-icon">💎</span></div>
+          <h3>Votre sélection</h3>
+          <div class="summary-product" id="summaryProduct">110 Diamonds</div>
+          <div class="summary-divider"></div>
+          <div class="summary-row"><span>Catégorie</span><b id="summaryCategory">Diamants UID</b></div>
+          <div class="summary-row"><span>Prix</span><b id="summaryPrice">4 400 Ar</b></div>
+          <div class="summary-total"><span>Total estimé</span><b id="summaryTotal">4 400 Ar</b></div>
+          <a class="whatsapp-btn" id="whatsappOrder" href="https://wa.me/261382833982" target="_blank" rel="noopener">Contacter sur WhatsApp ↗</a>
+          <p class="summary-help">La commande n'est pas automatiquement payée ou rechargée. Attendez la confirmation du vendeur.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><div class="eyebrow">BESOIN D'AIDE ?</div><h2>On est là pour <span>vous aider.</span></h2><p>Une question sur une offre ou votre commande ? Contactez directement SAIA TOP UP MANAKARA.</p></div>
+      <div class="contact-card"><div class="contact-avatar">NS</div><div><b>Nantenaina Saia</b><small>Responsable • SAIA TOP UP MANAKARA</small><strong>038 28 339 82</strong></div><a href="https://wa.me/261382833982" target="_blank" rel="noopener" aria-label="WhatsApp">↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#accueil"><span class="brand-mark">S</span><span>SAIA <b>TOP UP</b><small>MANAKARA</small></span></a><p>© <span id="year"></span> SAIA TOP UP MANAKARA. Tous droits réservés.</p><a href="#accueil">Retour en haut ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
